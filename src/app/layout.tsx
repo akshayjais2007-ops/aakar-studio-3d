@@ -15,6 +15,7 @@ const sans = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aakar-studio-3d.vercel.app"),
   title: "Aakar Studio — Digital Flagships Built to Walk Into",
   description:
     "Custom, mobile-first websites, interactive 3D scroll experiences, and full-stack web apps for businesses and brands.",
