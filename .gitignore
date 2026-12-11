@@ -43,3 +43,7 @@ next-env.d.ts
 # Raw source assets (keep repo fast)
 assets/
 /tmp/
+
+# Raw source assets (keep repo fast)
+assets/
+/tmp/
