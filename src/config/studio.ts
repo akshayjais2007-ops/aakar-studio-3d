@@ -104,6 +104,7 @@ export const SHOWCASE_SCREENS: ShowcaseItem[] = [
     bg: "#1B2138",
     accent: "#E87A5D",
     fg: "#F6F5F2",
+    liveUrl: "https://hostel-connect-4029.ai.studio/",
     repoUrl: "https://github.com/akshayjais2007-ops/hostel-connect-app",
   },
   {
