@@ -190,6 +190,7 @@ const LIGHTBOX_PROJECTS: LightboxProject[] = [
     description:
       "Unified student hostel platform with live notices, roommate matching, maintenance requests, and real-time resident chat.",
     stack: ["TypeScript", "Vite", "Firebase", "Tailwind"],
+    liveUrl: "https://hostel-connect-4029.ai.studio/",
     githubUrl: "https://github.com/akshayjais2007-ops/hostel-connect-app",
   },
   {
